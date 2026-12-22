@@ -17,7 +17,7 @@ Linux on Wayland (2026-11-12): on Ubuntu 26.04 from USB the first 1.5.1 `.deb` n
 
 Newest entries first. One per work session, brief.
 
-- 2026-12-22: electron/electron#55761: one comment (December 10) from the developer of MarkdownPoint, another Electron presentation app with the same Wayland problem, offering to make the PR with the proposed API; still no reply from Electron's team.
+- 2026-12-22: electron/electron#55761: one comment (December 10) from the developer of MarkdownPoint, another Electron presentation app with the same Wayland problem, offering to make the PR with the proposed API; still no reply from Electron's team. Nilo parks it in the backlog ("Waiting on others") until Electron moves.
 - 2026-11-25: electron/electron#55761 still open with no reply after two weeks (only the automatic `enhancement` label). Nothing to do; check it again later.
 - 2026-11-12: feature request to Electron for full screen on a given display (electron/electron#55761), instead of a PR.
 - 2026-11-12: Nilo publishes the v1.5.1 release (it had stayed a draft since November 9) with the new `.deb`; the website's three download links work.
